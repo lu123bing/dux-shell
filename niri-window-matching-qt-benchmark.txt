@@ -1,0 +1,13 @@
+********* Start testing of qmltestrunner *********
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20260810), arch unknown
+PASS   : qmltestrunner::NiriSorter::initTestCase()
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 4 4 loops 1000 baseline/candidate ms 0.049 0.051 samples [0.046,0.046,0.049,0.055,0.063] [0.048,0.05,0.051,0.059,0.063]
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 8 4 loops 500 baseline/candidate ms 0.096 0.09 samples [0.086,0.088,0.096,0.1,0.104] [0.084,0.088,0.09,0.094,0.098]
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 32 8 loops 125 baseline/candidate ms 0.568 0.36 samples [0.544,0.544,0.568,0.576,0.672] [0.336,0.336,0.36,0.408,0.416]
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 64 16 loops 62 baseline/candidate ms 1.8870967741935485 0.8709677419354839 samples [1.5806451612903225,1.6451612903225807,1.8870967741935485,1.967741935483871,1.9838709677419355] [0.8064516129032258,0.8387096774193549,0.8709677419354839,0.8870967741935484,0.967741935483871]
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 128 24 loops 31 baseline/candidate ms 8.483870967741936 2.967741935483871 samples [6.709677419354839,7.548387096774194,8.483870967741936,11.774193548387096,14.290322580645162] [1.967741935483871,2.2580645161290325,2.967741935483871,3.2580645161290325,4.032258064516129]
+QDEBUG : qmltestrunner::NiriSorter::test_compare() qml: windows/groups 128 1 loops 31 baseline/candidate ms 8 7.451612903225806 samples [7.774193548387097,7.903225806451613,8,8.161290322580646,8.161290322580646] [7.258064516129032,7.290322580645161,7.451612903225806,7.483870967741935,7.548387096774194]
+PASS   : qmltestrunner::NiriSorter::test_compare()
+PASS   : qmltestrunner::NiriSorter::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 8040ms
+********* Finished testing of qmltestrunner *********
